@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade6</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <h1>Projeto atividade6</h1>
+    <script src="js/script.js"></script>
+    <input type="number" id="reais" placeholder="Digite o valor em Reais">
+    <br><br>
+
+    <input type="number" id="cotacao" placeholder="Digite a cotação do Dólar">
+    <br><br>
+
+    <button onclick="converter()">Converter</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function converter() {
+            var valorReais = Number(document.getElementById("reais").value);
+            var cotacaoDolar = Number(document.getElementById("cotacao").value);
+
+            var valorDolar = valorReais / cotacaoDolar;
+
+            document.getElementById("resultado").innerHTML =
+            "O valor em Dólares é: US$ " + valorDolar;
+        }
+    </script>
+
+</body>
+</html>

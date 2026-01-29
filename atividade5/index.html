@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade5</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <script src="js/script.js"></script>
+     <h1>Calculadora de Média</h1>
+
+    <input type="number" id="nota1" placeholder="Digite a primeira nota">
+    <br><br>
+
+    <input type="number" id="nota2" placeholder="Digite a segunda nota">
+    <br><br>
+
+    <input type="number" id="nota3" placeholder="Digite a terceira nota">
+    <br><br>
+
+    <button onclick="calcularMedia()">Calcular</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function calcularMedia() {
+            var n1 = Number(document.getElementById("nota1").value);
+            var n2 = Number(document.getElementById("nota2").value);
+            var n3 = Number(document.getElementById("nota3").value);
+
+            var media = (n1 + n2 + n3) / 3;
+
+            document.getElementById("resultado").innerHTML =
+                "A média final é: " + media;
+        }
+    </script>
+</body>
+</html>
